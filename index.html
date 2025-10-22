@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 Project</title>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #dbeeff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #b3d4ff;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        header img {
+            width: 120px;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 15px 0 5px;
+            color: #1a1a1a;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+        }
+
+        header p {
+            color: #444;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #b3d4ff;
+            text-decoration: underline;
+        }
+
+        section {
+            margin: 40px auto;
+            width: 85%;
+            max-width: 900px;
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            background-color: #b3d4ff;
+            padding: 10px;
+            border-radius: 5px;
+            color: #1a1a1a;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        h3 {
+            color: darkblue;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        ul, ol, dl {
+            margin-left: 25px;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        dt {
+            font-weight: 600;
+            color: darkblue;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        dd {
+            margin-bottom: 10px;
+        }
+
+        .works img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 15px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+
+        form {
+            background-color: #f7f9fc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+        form label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #1a1a1a;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        form input[type="text"],
+        form input[type="email"],
+        form select,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #999;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        form input[type="radio"] {
+            margin-right: 5px;
+        }
+
+        form button {
+            background-color: #4a63e7;
+            color: white;
+            border: none;
+            font-size: 16px;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        form button:hover {
+            background-color: #3b4fc0;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            font-family: 'Open Sans', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#works">My Works</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <header>
+        <img src="Negro.jpg" alt="Profile Picture">
+        <h1>Leeroy Jethro Montano Torres</h1>
+        <p>Student | OB Montessori Center | 9 – Emerald</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I’m Leeroy Torres, a student who loves playing video games and sports. I’m 5'6-7 and weigh 75 kg. In my free time, I enjoy playing basketball and biking.</p>
+
+        <h3>My Skills & Interests</h3>
+        <ul>
+            <li>Basketball</li>
+            <li>Biking</li>
+            <li>Video Games</li>
+        </ul>
+
+        <h3>My Hobbies</h3>
+        <ol>
+            <li>Basketball</li>
+            <li>Eating</li>
+            <li>Sleeping</li>
+        </ol>
+
+        <h3>What I Do</h3>
+        <dl>
+            <dt>Playing Video Games</dt>
+            <dd>I love playing since it’s very stress-relieving.</dd>
+
+            <dt>Sports</dt>
+            <dd>I stay active by playing basketball and biking whenever I can.</dd>
+
+            <dt>Eating</dt>
+            <dd>I love eating, which keeps me energized throughout the day.</dd>
+        </dl>
+    </section>
+
+    <section id="works" class="works">
+        <h2>My Works</h2>
+        <img src="SS1.png" alt="Screenshot 1">
+        <img src="SS2.png" alt="Screenshot 2">
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <div>
+                <label>Your Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div>
+                <label>Your Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div>
+                <label>How did you find out about me?</label>
+                <input type="radio" name="source" value="Facebook"> Facebook
+                <input type="radio" name="source" value="School"> School
+                <input type="radio" name="source" value="Others"> Others
+            </div>
+
+            <div>
+                <label>Services Preferred:</label>
+                <select>
+                    <option>Web Design</option>
+                    <option>Graphic Design</option>
+                    <option>Video Game Design</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Any Feedback?</label>
+                <textarea rows="4" placeholder="Your message"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Leeroy Jethro Montano Torres. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
